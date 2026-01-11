@@ -1,0 +1,30 @@
+{
+  "name": "webanvil",
+  "description": "Web development toolkit",
+  "version": "0.0.6",
+  "type": "commonjs",
+  "workspaces": [
+    "lib/",
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "tsc --build --clean"
+  },
+  "author": "Mateusz Pietrzak",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mzpkdev/webanvil.git"
+  },
+  "keywords": [
+    "webanvil",
+    "cli"
+  ],
+  "dependencies": {
+    "cmdore": "^0.0.7",
+    "vite": "^7.1.4",
+    "vite-plugin-node": "^7.0.0"
+  }
+}
